@@ -192,6 +192,11 @@ namespace SceneGraphUI
 		float GetFontSize() const;
 		void SetFontSize(float NewFontSize);
 
+		void SetBackgroundColor(ImVec4 NewValue);
+		void SetNodeBackgroundColors(ImVec4 EvenNodeColor, ImVec4 OddNodeColor);
+		void SetConnectorLineColor(ImVec4 NewValue);
+		void SetSelectedNodeConnectorLineColor(ImVec4 NewValue);
+
 		void SetNodeRenderPredicate(std::function<bool(SceneGraphUI::NodeHandle)> Predicate);
 		void SetNodeDisplayNameProvider(std::function<std::string(SceneGraphUI::NodeHandle)> Provider);
 		void SetNodeChildrenVisiblePredicate(std::function<bool(SceneGraphUI::NodeHandle)> Predicate);

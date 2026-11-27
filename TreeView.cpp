@@ -909,6 +909,27 @@ void TreeView::SetFontSize(float NewFontSize)
 	IconsSize = ImVec2(FontSize, FontSize);
 }
 
+void TreeView::SetBackgroundColor(ImVec4 NewValue)
+{
+	BackgroundColor = NewValue;
+}
+
+void TreeView::SetNodeBackgroundColors(ImVec4 EvenNodeColor, ImVec4 OddNodeColor)
+{
+	EvenNodeBackgroundColor = EvenNodeColor;
+	OddNodeBackgroundColor = OddNodeColor;
+}
+
+void TreeView::SetConnectorLineColor(ImVec4 NewValue)
+{
+	ConnectorLineColor = NewValue;
+}
+
+void TreeView::SetSelectedNodeConnectorLineColor(ImVec4 NewValue)
+{
+	SelectedNodeConnectorLineColor = NewValue;
+}
+
 //void FESceneGraphUI::DebugCreateRandomWidgets(bool bInteractive)
 //{
 //	FETexture* RandomIcon = GetRandomDebugIcon();
