@@ -722,7 +722,7 @@ void TreeView::RenderNodeWidgets(SceneGraphUI::NodeHandle Node)
 			ImGui::PushStyleColor(ImGuiCol_ButtonActive, Widget.ActiveColor);
 			
 			std::string ButtonID = "##" + ToString(Widget.ID) + "_" + ToString(Node.GetID());
-			if (ImGui::ImageButton(ButtonID.c_str(), IconToUse, IconsSize * WidgetIconScale))
+			if (ImGui::ImageButton(ButtonID.c_str(), IconToUse, IconsSize * WidgetIconScale, ImVec2(0.0f, 0.0f), ImVec2(1.0f, 1.0f), ImVec4(0.0f, 0.0f, 0.0f, 0.0f), Widget.IconColor))
 			{
 				if (Widget.OnClickCallback != nullptr)
 					Widget.OnClickCallback(Node);
@@ -742,7 +742,7 @@ void TreeView::RenderNodeWidgets(SceneGraphUI::NodeHandle Node)
 		}
 		else
 		{
-			ImGui::Image(IconToUse, IconsSize * WidgetIconScale);
+			ImGui::ImageWithBg(IconToUse, IconsSize * WidgetIconScale, ImVec2(0.0f, 0.0f), ImVec2(1.0f, 1.0f), ImVec4(0.0f, 0.0f, 0.0f, 0.0f), Widget.IconColor);
 		}
 
 		if (ImGui::IsItemHovered() && !Widget.TooltipText.empty())

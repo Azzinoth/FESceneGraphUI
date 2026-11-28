@@ -33,6 +33,7 @@ namespace SceneGraphUI
 
 		ImTextureID Icon = 0;
 		std::function<ImTextureID (SceneGraphUI::NodeHandle)> DynamicIconProvider = nullptr;
+		ImVec4 IconColor = ImVec4(1.0f, 1.0f, 1.0f, 1.0f);
 
 		ImVec4 HoveredColor = ImVec4(1.0f, 1.0f, 1.0f, 0.2f);
 		ImVec4 ActiveColor = ImVec4(1.0f, 1.0f, 1.0f, 0.3f);
