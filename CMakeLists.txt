@@ -96,8 +96,6 @@ include_directories(
 
 # Expose our own include directory to consumers
 target_include_directories(FESceneGraphUI PUBLIC ${CMAKE_CURRENT_SOURCE_DIR})
-# stduuid includes <gsl/span>, and BackendInterface.h exposes FEUUID, so consumers need this path too.
-target_include_directories(FESceneGraphUI PUBLIC ${CMAKE_CURRENT_SOURCE_DIR}/ThirdParty/stduuid)
 
 # Export for parent scope
 set(FE_SCENE_GRAPH_UI_DIR ${CMAKE_CURRENT_SOURCE_DIR} PARENT_SCOPE)

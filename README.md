@@ -66,7 +66,7 @@ This modularity makes it easier to include just the engine in applications that 
 
 This project uses the following third-party libraries:
 
-1) **stduuid**: This library is licensed under the MIT License. The full license text can be found at [stduuid's GitHub repository](https://github.com/mariusbancila/stduuid/blob/master/LICENSE). It includes a bundled copy of [Microsoft GSL](https://github.com/microsoft/GSL), which is also licensed under the MIT License.
+1) **stduuid**: This library is licensed under the MIT License. The full license text can be found at [stduuid's GitHub repository](https://github.com/mariusbancila/stduuid/blob/master/LICENSE).
 
 ## Projects Using FESceneGraphUI
 
